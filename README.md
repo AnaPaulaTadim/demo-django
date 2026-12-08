@@ -80,3 +80,30 @@ Também foram realizadas as seguintes atividades:
 #### Tela 3 — Página inicial com o botão "+ Nova mensagem"
 
 ![Tela 3](<docs/tela 3.png>)
+
+### Roteiro 6 — Editar e remover: finalizando o ciclo CRUD com Django
+
+Neste roteiro, foram implementados o **U (Update)** e o **D (Delete)**, completando o ciclo CRUD direto pela página, sem usar o painel administrativo.
+
+Testes realizados:
+
+- **Create / Read:** criação da mensagem "SEGUNDO TESTE" pelo formulário, exibida na lista com categoria, tags e os novos links **editar** e **remover**.
+- **Update:** o formulário de edição abre já preenchido com os dados atuais, inclusive as tags. Após alterar o título e trocar a tag, a lista mostra a mensagem atualizada.
+- **Delete:** ao clicar em **remover**, é exibida uma página de confirmação. Em **Cancelar**, nada é apagado; em **Sim, remover**, a mensagem é excluída via POST.
+- **Casos de borda:** acessar um id inexistente (ex.: `/mensagens/9999/editar/`) exibe a página 404, e salvar a edição com o título em branco mostra o erro de validação sem alterar a mensagem.
+
+#### Lista de mensagens com os links editar e remover
+
+![Teste](docs/teste.png)
+
+#### Editando uma mensagem
+
+![Editando](docs/editando.png)
+
+#### Título atualizado
+
+![Título atualizado](<docs/Título Atualizado.png>)
+
+#### Confirmação de remoção
+
+![Removendo](docs/removendo.png)
